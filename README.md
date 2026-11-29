@@ -23,7 +23,7 @@ I specialize in building **high-performance Python backends**, **asynchronous AP
 - 🚀 **Backend Focus:** Designing fast, concurrent services with **FastAPI** and **Asyncio**
 - 🧠 **AI & Data:** Working with data pipelines, machine learning models, and intelligent automation
 - 🏗️ **Engineering:** Clean architecture, RESTful API design, and containerization
-- 📍 **Location:** Turkey 🇹🇷
+- 📍 **Location:** Turkiye 🇹🇷
 
 ---
 
