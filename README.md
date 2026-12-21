@@ -32,6 +32,7 @@ Computer Science student & **Python Backend Developer** focused on **asynchronou
 | Project | Pull Request | Summary | Status |
 | :--- | :--- | :--- | :---: |
 | [**ossf/cve-bin-tool**](https://github.com/ossf/cve-bin-tool) *(OpenSSF)* | [#6184](https://github.com/ossf/cve-bin-tool/pull/6184) | Preserved CPE 2.2/2.3 `update` component in decoded versions to fix missed exact-version CVE matches ([#5517](https://github.com/ossf/cve-bin-tool/issues/5517)) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) |
+| [**ossf/cve-bin-tool**](https://github.com/ossf/cve-bin-tool) *(OpenSSF)* | [#6367](https://github.com/ossf/cve-bin-tool/pull/6367) | Added offline `Epss_Source` unit tests reaching 100% statement & branch coverage for `epss_source.py` ([#4256](https://github.com/ossf/cve-bin-tool/issues/4256)) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=github&logoColor=white) |
 
 ---
 
